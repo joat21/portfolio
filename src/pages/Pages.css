@@ -1,0 +1,143 @@
+.intro h2,
+.page-heading h2,
+.project-placeholder h2 {
+  margin: 0 0 19px;
+  color: var(--text);
+  font-size: clamp(37px, 4.2vw, 50px);
+  font-weight: 660;
+  letter-spacing: -1.8px;
+  line-height: 1.16;
+}
+
+.intro p,
+.page-heading p,
+.project-placeholder p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.78;
+}
+
+.specialization-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  margin: 39px 0 64px;
+}
+
+.specialization-link {
+  position: relative;
+  display: flex;
+  min-height: 126px;
+  flex-direction: column;
+  gap: 9px;
+  overflow: hidden;
+  padding: 17px;
+  border: 1px solid var(--specialization-border);
+  border-radius: 7px;
+  background: var(--specialization-bg);
+  color: var(--specialization-text);
+  text-decoration: none;
+  transition:
+    background 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease;
+}
+
+.specialization-link::after {
+  position: absolute;
+  right: 17px;
+  bottom: 0;
+  left: 17px;
+  height: 2px;
+  background: var(--accent);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s ease;
+}
+
+.specialization-link:hover {
+  border-color: var(--specialization-hover-border);
+  background: var(--specialization-hover-bg);
+  transform: translateY(-2px);
+}
+
+.specialization-link:hover::after {
+  transform: scaleX(1);
+}
+
+.specialization-link-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--text);
+}
+
+.specialization-link strong {
+  font-size: 17px;
+  font-weight: 630;
+  letter-spacing: -0.2px;
+}
+
+.specialization-link b {
+  color: var(--accent);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.placeholder-section h3 {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 28px;
+  letter-spacing: -0.7px;
+}
+
+.placeholder-section p,
+.result-note {
+  color: var(--quiet) !important;
+}
+
+.project-placeholder {
+  max-width: 800px;
+}
+
+.back-link {
+  display: inline-flex;
+  margin: 0 0 28px;
+  color: var(--nav-color);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .intro h2,
+  .page-heading h2,
+  .project-placeholder h2 {
+    font-size: 37px;
+  }
+
+  .intro p,
+  .page-heading p,
+  .project-placeholder p {
+    font-size: 17px;
+  }
+
+  .specialization-links {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    margin: 29px 0 47px;
+  }
+
+  .specialization-link {
+    min-height: 0;
+    padding: 14px 15px;
+  }
+}
