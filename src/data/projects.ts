@@ -2,7 +2,7 @@ import type { ProjectMetadata } from "../types/project";
 
 export const projectMetadata: ProjectMetadata[] = [
   {
-    slug: "thermospec",
+    slug: "thermo-spec",
     title: "ThermoSpec",
     description:
       "B2B-веб-приложение для импорта, нормализации, поиска и сравнения данных из каталогов инженерного оборудования.",
@@ -99,7 +99,7 @@ export const projectMetadata: ProjectMetadata[] = [
     homeOrder: 1,
   },
   {
-    slug: "servicedesk",
+    slug: "service-desk",
     title: "ServiceDesk",
     description:
       "Корпоративный портал для автоматизации внутренних обращений сотрудников компании: создание заявок, маршрутизация исполнителям, контроль сроков и администрирование системы.",
@@ -177,7 +177,7 @@ export const projectMetadata: ProjectMetadata[] = [
     homeOrder: 2,
   },
   {
-    slug: "alfatelecom",
+    slug: "alfa-telecom",
     title: "Альфа-Телеком",
     description:
       "Веб-приложение для оператора сотовой связи: личный кабинет абонента и административная панель управления тарифами, услугами и клиентскими данными.",
@@ -252,7 +252,7 @@ export const projectMetadata: ProjectMetadata[] = [
     ],
   },
   {
-    slug: "pizzashop",
+    slug: "pizza-shop",
     title: "PizzaShop",
     description:
       "Fullstack-интернет-магазин пиццы с каталогом, фильтрацией и сортировкой, корзиной, оформлением заказов и личным кабинетом пользователя.",

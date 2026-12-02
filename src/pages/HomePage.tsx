@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import "./Pages.css";
+import { ProjectList } from "../components/projects/ProjectList";
+import { projectMetadata } from "../data/projects";
 
 const specializations = [
   {
@@ -20,6 +22,10 @@ const specializations = [
 ];
 
 export function HomePage() {
+  const projects = projectMetadata
+    .filter((project) => project.homeOrder)
+    .sort((a, b) => a.homeOrder! - b.homeOrder!);
+
   return (
     <>
       <section className="intro">
@@ -43,7 +49,7 @@ export function HomePage() {
       </section>
       <section className="placeholder-section">
         <h3>Проекты</h3>
-        <p>Карточки проектов будут добавлены на следующем этапе.</p>
+        <ProjectList projects={projects} />
       </section>
     </>
   );
