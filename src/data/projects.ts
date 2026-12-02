@@ -106,18 +106,7 @@ export const projectMetadata: ProjectMetadata[] = [
     specializations: {
       frontend: 2,
     },
-    stack: [
-      {
-        label: "Frontend",
-        items: [
-          "React",
-          "TypeScript",
-          "TanStack Query",
-          "Tailwind CSS",
-          "HeroUI",
-        ],
-      },
-    ],
+    stack: ["React", "TypeScript", "TanStack Query", "Tailwind CSS", "HeroUI"],
     featuredStack: [],
     links: [
       {

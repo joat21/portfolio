@@ -1,15 +1,23 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import type { ProjectMetadata } from "../../types/project";
+import { publicAssetUrl } from "../../utils/publicAssetUrl";
+import { ImagePlaceholder } from "./ImagePlaceholder";
 
 function Preview({ project }: { project: ProjectMetadata }) {
-  return (
+  const [failed, setFailed] = useState(!project.thumbnail);
+
+  return project.thumbnail && !failed ? (
     <img
       className="project-thumbnail-image"
-      src={project.thumbnail}
+      src={publicAssetUrl(project.thumbnail)}
       alt=""
       loading="lazy"
       decoding="async"
+      onError={() => setFailed(true)}
     />
+  ) : (
+    <ImagePlaceholder />
   );
 }
 
