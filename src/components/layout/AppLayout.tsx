@@ -13,7 +13,7 @@ export function AppLayout() {
     <div className="site-layout">
       <aside className="sidebar">
         <div className="identity">
-          <h1>Имя Фамилия</h1>
+          <h1>Эдуард Ридель</h1>
           <p className="role">Frontend / Fullstack Developer</p>
           <p className="short-bio">
             Разрабатываю веб-приложения с акцентом на интерфейсы и работу с
