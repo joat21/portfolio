@@ -329,7 +329,7 @@ export const projectMetadata: ProjectMetadata[] = [
     slug: "stop-list",
     title: "Стоп-лист смены",
     description:
-      "Fullstack-сервис для управления стоп-листом блюд: фиксация причины и срока недоступности, просмотр активных позиций и истории изменений.",
+      "Сервис для управления стоп-листом блюд: фиксация причины и срока недоступности, просмотр активных позиций и истории изменений.",
     specializations: {
       fullstack: 3,
     },
@@ -343,11 +343,15 @@ export const projectMetadata: ProjectMetadata[] = [
         items: ["Node.js", "Express", "TypeScript"],
       },
       {
-        label: "База данных и ORM",
+        label: "Data",
         items: ["SQLite", "Prisma ORM"],
       },
+      {
+        label: "Testing",
+        items: ["Vitest"],
+      },
     ],
-    featuredStack: [],
+    featuredStack: ["React", "TypeScript", "Node.js", "SQLite"],
     links: [
       {
         type: "repository",
