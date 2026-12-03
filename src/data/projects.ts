@@ -58,40 +58,40 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://drive.google.com/file/d/1T_Zrrj7XZh7SwN1jCgMlrryyAkieclwN/view?usp=drive_link",
       },
     ],
-    thumbnail: "/images/projects/thermospec/data-selection.png",
+    thumbnail: "/images/projects/thermo-spec/thumbnail.webp",
     gallery: [
       {
-        src: "/images/projects/thermospec/data-selection.png",
+        src: "/images/projects/thermo-spec/data-selection.webp",
         alt: "Выбор области данных для импорта из Excel",
         caption: "Выбор области данных для импорта из Excel",
       },
       {
-        src: "/images/projects/thermospec/excel-import-mapping.png",
+        src: "/images/projects/thermo-spec/excel-import-mapping.webp",
         alt: "Массовый импорт данных из Excel",
         caption: "Массовый импорт данных из Excel",
       },
       {
-        src: "/images/projects/thermospec/single-import.png",
+        src: "/images/projects/thermo-spec/single-import.webp",
         alt: "Единичный импорт данных из PDF и Word",
         caption: "Единичный импорт данных из PDF и Word",
       },
       {
-        src: "/images/projects/thermospec/search.png",
+        src: "/images/projects/thermo-spec/search.webp",
         alt: "Поиск оборудования",
         caption: "Поиск оборудования",
       },
       {
-        src: "/images/projects/thermospec/comparison.png",
+        src: "/images/projects/thermo-spec/comparison.webp",
         alt: "Сравнение оборудования",
         caption: "Сравнение оборудования",
       },
       {
-        src: "/images/projects/thermospec/project-management.png",
+        src: "/images/projects/thermo-spec/project.webp",
         alt: "Управление проектами",
         caption: "Управление проектами",
       },
       {
-        src: "/images/projects/thermospec/attributes.png",
+        src: "/images/projects/thermo-spec/attributes.webp",
         alt: "Управление атрибутами каталога",
         caption: "Управление атрибутами каталога",
       },
@@ -115,50 +115,50 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://github.com/joat21/ServiceDesk",
       },
     ],
-    thumbnail: "/images/projects/servicedesk/create-ticket.png",
+    thumbnail: "/images/projects/service-desk/thumbnail.webp",
     gallery: [
       {
-        src: "/images/projects/servicedesk/create-ticket.png",
+        src: "/images/projects/service-desk/create-ticket.webp",
         alt: "Форма создания заявки",
         caption: "Создание заявки",
       },
       {
-        src: "/images/projects/servicedesk/employee-tickets.png",
+        src: "/images/projects/service-desk/employee-tickets.webp",
         alt: "Список заявок сотрудника",
         caption: "Список заявок сотрудника",
       },
       {
-        src: "/images/projects/servicedesk/completed-ticket-details.png",
+        src: "/images/projects/service-desk/completed-ticket-details.webp",
         alt: "Карточка заявки для сотрудника",
         caption: "Карточка заявки для сотрудника",
       },
       {
-        src: "/images/projects/servicedesk/performer-tickets.png",
+        src: "/images/projects/service-desk/performer-tickets.webp",
         alt: "Список заявок исполнителя",
         caption: "Список заявок исполнителя",
       },
       {
-        src: "/images/projects/servicedesk/performer-ticket.png",
+        src: "/images/projects/service-desk/performer-ticket.webp",
         alt: "Детальная карточка заявки для исполнителя",
         caption: "Детальная карточка заявки для исполнителя",
       },
       {
-        src: "/images/projects/servicedesk/performers.png",
+        src: "/images/projects/service-desk/performers.webp",
         alt: "Назначение исполнителей",
         caption: "Назначение исполнителей",
       },
       {
-        src: "/images/projects/servicedesk/admin-tickets.png",
+        src: "/images/projects/service-desk/admin-tickets.webp",
         alt: "Ручная маршрутизация заявок",
         caption: "Ручная маршрутизация заявок",
       },
       {
-        src: "/images/projects/servicedesk/admins.png",
+        src: "/images/projects/service-desk/admins.webp",
         alt: "Назначение региональных администраторов",
         caption: "Назначение региональных администраторов",
       },
       {
-        src: "/images/projects/servicedesk/categories.png",
+        src: "/images/projects/service-desk/categories.webp",
         alt: "Управление категориями и SLA",
         caption: "Управление категориями и SLA",
       },
@@ -201,40 +201,40 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://alpha-telecom.vercel.app",
       },
     ],
-    thumbnail: "/images/projects/alfatelecom/catalog.png",
+    thumbnail: "/images/projects/alfa-telecom/thumbnail.webp",
     gallery: [
       {
-        src: "/images/projects/alfatelecom/catalog.png",
+        src: "/images/projects/alfa-telecom/catalog.webp",
         alt: "Каталог тарифов",
         caption: "Каталог тарифов",
       },
       {
-        src: "/images/projects/alfatelecom/tariff.png",
+        src: "/images/projects/alfa-telecom/tariff.webp",
         alt: "Страница тарифа",
         caption: "Страница тарифа",
       },
       {
-        src: "/images/projects/alfatelecom/tariff-constructor.png",
+        src: "/images/projects/alfa-telecom/tariff-constructor.webp",
         alt: "Конструктор тарифов в личном кабинете",
         caption: "Конструктор тарифов (клиент)",
       },
       {
-        src: "/images/projects/alfatelecom/change-tariff.png",
+        src: "/images/projects/alfa-telecom/change-tariff.webp",
         alt: "Смена тарифа",
         caption: "Смена тарифа",
       },
       {
-        src: "/images/projects/alfatelecom/cart.png",
+        src: "/images/projects/alfa-telecom/cart.webp",
         alt: "Корзина",
         caption: "Корзина",
       },
       {
-        src: "/images/projects/alfatelecom/admin-tariffs.png",
+        src: "/images/projects/alfa-telecom/admin-tariffs.webp",
         alt: "Управление тарифами в административной панели",
         caption: "Управление тарифами",
       },
       {
-        src: "/images/projects/alfatelecom/admin-tariff-constructor.png",
+        src: "/images/projects/alfa-telecom/admin-tariff-constructor.webp",
         alt: "Конструктор тарифов в административной панели",
         caption: "Конструктор тарифов (админ)",
       },
@@ -293,31 +293,30 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://react-pizza.website.yandexcloud.net/",
       },
     ],
-    // Имена назначения. При копировании скриншотов из repo-images переименуй файлы соответственно.
-    thumbnail: "/images/projects/pizzashop/catalog.webp",
+    thumbnail: "/images/projects/pizza-shop/thumbnail.webp",
     gallery: [
       {
-        src: "/images/projects/pizzashop/catalog.webp",
+        src: "/images/projects/pizza-shop/catalog.webp",
         alt: "Каталог пиццы",
         caption: "Каталог",
       },
       {
-        src: "/images/projects/pizzashop/product.webp",
+        src: "/images/projects/pizza-shop/pizza.webp",
         alt: "Страница товара",
         caption: "Страница товара",
       },
       {
-        src: "/images/projects/pizzashop/cart.webp",
+        src: "/images/projects/pizza-shop/cart.webp",
         alt: "Корзина",
         caption: "Корзина",
       },
       {
-        src: "/images/projects/pizzashop/checkout.webp",
+        src: "/images/projects/pizza-shop/order.webp",
         alt: "Оформление заказа",
         caption: "Оформление заказа",
       },
       {
-        src: "/images/projects/pizzashop/account.webp",
+        src: "/images/projects/pizza-shop/profile.webp",
         alt: "Личный кабинет пользователя",
         caption: "Личный кабинет",
       },
@@ -359,6 +358,14 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://client-beta-swart-60.vercel.app/",
       },
     ],
+    thumbnail: "/images/projects/stop-list/thumbnail.webp",
+    gallery: [
+      {
+        src: "/images/projects/stop-list/stop-list.webp",
+        alt: "Стоп-лист блюд",
+        caption: "Стоп-лист блюд",
+      },
+    ],
   },
   {
     slug: "connect4",
@@ -382,7 +389,33 @@ export const projectMetadata: ProjectMetadata[] = [
         url: "https://github.com/joat21/Connect4",
       },
     ],
-    // Галерея будет добавлена после подготовки скриншотов.
-    gallery: [],
+    thumbnail: "/images/projects/connect4/thumbnail.webp",
+    gallery: [
+      {
+        src: "/images/projects/connect4/game-board.webp",
+        alt: "Игровое поле",
+        caption: "Игровое поле",
+      },
+      {
+        src: "/images/projects/connect4/completed-game.webp",
+        alt: "Завершенная партия",
+        caption: "Завершенная партия",
+      },
+      {
+        src: "/images/projects/connect4/theme-settings.webp",
+        alt: "Выбор темы и цветов фишек",
+        caption: "Выбор темы и цветов фишек",
+      },
+      {
+        src: "/images/projects/connect4/game-sessions-history.webp",
+        alt: "История партий",
+        caption: "История партий",
+      },
+      {
+        src: "/images/projects/connect4/game-replay.webp",
+        alt: "Просмотр повтора партии",
+        caption: "Просмотр повтора партии",
+      },
+    ],
   },
 ];
