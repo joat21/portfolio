@@ -441,6 +441,12 @@
   flex-direction: column;
 }
 
+.project-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .project-card {
   display: grid;
   grid-template-columns: minmax(210px, 39%) minmax(0, 1fr);
@@ -455,15 +461,15 @@
     filter 0.28s ease;
 }
 
-.project-card:first-child {
+.project-card-link:first-child .project-card {
   padding-top: 0;
 }
 
-.project-card:last-child {
+.project-card-link:last-child .project-card {
   border-bottom: 0;
 }
 
-.project-card:focus-visible {
+.project-card-link:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 7px;
   border-radius: 4px;

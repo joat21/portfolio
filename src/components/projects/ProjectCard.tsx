@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { useState } from "react";
 import type { ProjectMetadata } from "../../types/project";
 import { publicAssetUrl } from "../../utils/publicAssetUrl";
@@ -25,11 +24,7 @@ export function ProjectCard({ project }: { project: ProjectMetadata }) {
   const technologies = project.featuredStack;
 
   return (
-    <Link
-      className="project-card"
-      to={`/projects/${project.slug}`}
-      aria-label={`Открыть проект ${project.title}`}
-    >
+    <article className="project-card" aria-label={`Проект ${project.title}`}>
       <div className="project-thumb">
         <Preview project={project} />
       </div>
@@ -46,6 +41,6 @@ export function ProjectCard({ project }: { project: ProjectMetadata }) {
           </div>
         )}
       </div>
-    </Link>
+    </article>
   );
 }

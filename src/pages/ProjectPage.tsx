@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { loadProjectContent } from "../data/loadProjectContent";
@@ -14,6 +14,11 @@ import "./Pages.css";
 
 export function ProjectPage() {
   const { slug } = useParams();
+  const location = useLocation();
+  const navigationState = location.state as { from?: unknown } | null;
+  const backTo = typeof navigationState?.from === "string" && navigationState.from.startsWith("/")
+    ? navigationState.from
+    : "/";
   const metadata = projectMetadata.find((item) => item.slug === slug);
   const [result, setResult] = useState<{
     slug: string;
@@ -51,7 +56,7 @@ export function ProjectPage() {
     return (
       <section className="project-placeholder">
         <h2>Проект не найден</h2>
-        <Link className="back-link" to="/">
+        <Link className="back-link" to={backTo}>
           ← На главную
         </Link>
       </section>
@@ -62,7 +67,7 @@ export function ProjectPage() {
   if (currentResult?.error)
     return (
       <section className="project-placeholder">
-        <Link className="back-link" to="/">
+        <Link className="back-link" to={backTo}>
           ← Назад
         </Link>
         <h2>Не удалось загрузить кейс</h2>
@@ -81,7 +86,7 @@ export function ProjectPage() {
 
   return (
     <article className="project-detail">
-      <Link className="back-link" to="/">
+      <Link className="back-link" to={backTo}>
         ← Назад
       </Link>
       <header className="detail-heading">
