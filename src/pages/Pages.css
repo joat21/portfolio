@@ -242,10 +242,11 @@
 }
 
 .gallery-image-frame {
+  display: flex;
+  flex-direction: column;
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  position: relative;
   background: var(--surface);
 }
 
@@ -253,6 +254,8 @@
   display: block;
   width: 100%;
   height: auto;
+  flex: 0 0 auto;
+  margin-block: auto;
 }
 
 .gallery-slide figcaption {
