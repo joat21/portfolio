@@ -377,17 +377,12 @@ export const projectMetadata: ProjectMetadata[] = [
     slug: "connect4",
     title: "Connect 4",
     description:
-      "Веб-версия игры «4 в ряд» с настройкой оформления, статистикой партий и возможностью просматривать повторы сыгранных игр.",
+      "Веб-версия игры «4 в ряд» с настройкой оформления, статистикой партий и возможностью просматривать повторы сыгранных партий.",
     specializations: {
       frontend: 5,
     },
-    stack: [
-      {
-        label: "Frontend",
-        items: ["React", "TypeScript"],
-      },
-    ],
-    featuredStack: [],
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    featuredStack: ["React", "TypeScript", "Tailwind CSS"],
     links: [
       {
         type: "repository",
