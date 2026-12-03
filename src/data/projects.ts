@@ -15,37 +15,36 @@ export const projectMetadata: ProjectMetadata[] = [
       {
         label: "Frontend",
         items: [
-          "React 19",
+          "React",
           "TypeScript",
           "Vite",
-          "Tailwind CSS v4",
+          "Tailwind CSS",
           "HeroUI",
-          "Lucide React",
-          "@dnd-kit",
           "Zustand",
           "TanStack Query",
+          "@dnd-kit",
         ],
       },
       {
         label: "Backend",
-        items: [
-          "Node.js",
-          "Express 5",
-          "TypeScript",
-          "PostgreSQL",
-          "Prisma ORM",
-        ],
+        items: ["Node.js", "Express", "TypeScript", "Zod"],
       },
       {
-        label: "AI и интеграции",
-        items: ["OpenAI SDK", "AWS S3 SDK"],
+        label: "Data",
+        items: ["PostgreSQL", "Prisma ORM", "Yandex Object Storage"],
       },
       {
-        label: "Хранение файлов",
-        items: ["Yandex Object Storage", "S3-compatible API"],
+        label: "Integrations",
+        items: ["OpenAI SDK", "AWS SDK (S3)"],
       },
     ],
-    featuredStack: [],
+    featuredStack: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "OpenAI SDK",
+    ],
     links: [
       {
         type: "repository",

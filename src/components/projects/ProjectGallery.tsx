@@ -68,7 +68,7 @@ export function ProjectGallery({ images }: { images: GalleryImage[] }) {
 
   return (
     <section className="gallery" aria-label="Галерея проекта">
-      <h3 className="gallery-heading">Галерея</h3>
+      <h3 className="gallery-heading">📸 Галерея</h3>
       <div className="gallery-frame">
         <div
           className="gallery-track"
