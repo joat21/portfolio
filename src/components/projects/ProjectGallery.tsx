@@ -37,16 +37,15 @@ export function ProjectGallery({ images }: { images: GalleryImage[] }) {
 
     if (!element) return;
 
+    const slides = element.querySelectorAll<HTMLElement>(".gallery-slide");
+
     const current = getActiveIndex(element);
-    const next = (current + direction + images.length) % images.length;
+    const next = (current + direction + slides.length) % slides.length;
 
-    const target = element.children[next] as HTMLElement | undefined;
-
-    if (!target) return;
-
-    element.scrollTo({
-      left: target.offsetLeft,
+    slides[next]?.scrollIntoView({
       behavior: "smooth",
+      block: "nearest",
+      inline: "start",
     });
   };
 
