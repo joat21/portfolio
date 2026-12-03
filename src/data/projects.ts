@@ -106,7 +106,7 @@ export const projectMetadata: ProjectMetadata[] = [
       frontend: 2,
     },
     stack: ["React", "TypeScript", "TanStack Query", "Tailwind CSS", "HeroUI"],
-    featuredStack: [],
+    featuredStack: ["React", "TypeScript", "TanStack Query", "HeroUI"],
     links: [
       {
         type: "repository",
