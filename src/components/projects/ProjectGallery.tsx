@@ -57,21 +57,24 @@ export function ProjectGallery({ images }: { images: GalleryImage[] }) {
         >
           {images.map((image, index) => (
             <figure className="gallery-slide" key={`${image.src}-${index}`}>
-              {failed[index] ? (
-                <ImagePlaceholder
-                  label={image.alt || "Изображение не загружено"}
-                />
-              ) : (
-                <img
-                  src={publicAssetUrl(image.src)}
-                  alt={image.alt}
-                  loading={index === 0 ? "eager" : "lazy"}
-                  decoding="async"
-                  onError={() =>
-                    setFailed((current) => ({ ...current, [index]: true }))
-                  }
-                />
-              )}
+              <div className="gallery-image-frame">
+                {failed[index] ? (
+                  <ImagePlaceholder
+                    label={image.alt || "Изображение не загружено"}
+                  />
+                ) : (
+                  <img
+                    src={publicAssetUrl(image.src)}
+                    alt={image.alt}
+                    loading={index === 0 ? "eager" : "lazy"}
+                    decoding="async"
+                    onError={() =>
+                      setFailed((current) => ({ ...current, [index]: true }))
+                    }
+                  />
+                )}
+              </div>
+
               {image.caption && <figcaption>{image.caption}</figcaption>}
             </figure>
           ))}

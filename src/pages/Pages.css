@@ -228,6 +228,7 @@
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
+
 .gallery-slide {
   position: relative;
   flex: 0 0 100%;
@@ -239,12 +240,21 @@
   border-radius: 4px;
   background: var(--bg-deep);
 }
-.gallery-slide img {
+
+.gallery-image-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  position: relative;
+  background: var(--surface);
+}
+
+.gallery-image-frame img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
 }
+
 .gallery-slide figcaption {
   position: absolute;
   right: 0;
