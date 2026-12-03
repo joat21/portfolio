@@ -173,21 +173,16 @@ export const projectMetadata: ProjectMetadata[] = [
       frontend: 4,
     },
     stack: [
-      {
-        label: "Frontend",
-        items: [
-          "React",
-          "TypeScript",
-          "Redux Toolkit",
-          "RTK Query",
-          "Formik",
-          "Yup",
-          "Ant Design",
-          "SCSS",
-        ],
-      },
+      "React",
+      "TypeScript",
+      "Redux Toolkit",
+      "RTK Query",
+      "Formik",
+      "Yup",
+      "Ant Design",
+      "SCSS",
     ],
-    featuredStack: [],
+    featuredStack: ["React", "TypeScript", "Redux Toolkit", "Ant Design"],
     links: [
       {
         type: "repository",
