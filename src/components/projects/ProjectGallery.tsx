@@ -10,14 +10,44 @@ export function ProjectGallery({ images }: { images: GalleryImage[] }) {
 
   if (!images.length) return null;
 
-  const move = (direction: number) => {
-    const next = (active + direction + images.length) % images.length;
-    track.current?.children[next]?.scrollIntoView({
-      behavior: "smooth",
-      block: "nearest",
-      inline: "start",
+  const getActiveIndex = (element: HTMLDivElement) => {
+    const slides = Array.from(
+      element.querySelectorAll<HTMLElement>(".gallery-slide"),
+    );
+
+    const trackLeft = element.getBoundingClientRect().left + element.clientLeft;
+
+    let activeIndex = 0;
+    let minDistance = Infinity;
+
+    slides.forEach((slide, index) => {
+      const distance = Math.abs(slide.getBoundingClientRect().left - trackLeft);
+
+      if (distance < minDistance) {
+        minDistance = distance;
+        activeIndex = index;
+      }
     });
-    setActive(next);
+
+    return activeIndex;
+  };
+
+  const move = (direction: number) => {
+    const element = track.current;
+
+    if (!element) return;
+
+    const current = getActiveIndex(element);
+    const next = (current + direction + images.length) % images.length;
+
+    const target = element.children[next] as HTMLElement | undefined;
+
+    if (!target) return;
+
+    element.scrollTo({
+      left: target.offsetLeft,
+      behavior: "smooth",
+    });
   };
 
   const handleKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
@@ -31,16 +61,10 @@ export function ProjectGallery({ images }: { images: GalleryImage[] }) {
     }
   };
 
-  const handleScroll = (event: React.UIEvent<HTMLDivElement, UIEvent>) => {
-    const el = event.currentTarget;
-    const slide = el.querySelector<HTMLElement>(".gallery-slide");
-    if (slide)
-      setActive(
-        Math.min(
-          images.length - 1,
-          Math.round(el.scrollLeft / (slide.offsetWidth + 16)),
-        ),
-      );
+  const handleScroll = (event: React.UIEvent<HTMLDivElement>) => {
+    const next = getActiveIndex(event.currentTarget);
+
+    setActive((current) => (current === next ? current : next));
   };
 
   return (
