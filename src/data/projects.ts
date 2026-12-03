@@ -238,7 +238,7 @@ export const projectMetadata: ProjectMetadata[] = [
     slug: "pizza-shop",
     title: "PizzaShop",
     description:
-      "Fullstack-интернет-магазин пиццы с каталогом, фильтрацией и сортировкой, корзиной, оформлением заказов и личным кабинетом пользователя.",
+      "Интернет-магазин пиццы с каталогом, фильтрацией и сортировкой, корзиной, оформлением заказов и личным кабинетом пользователя.",
     specializations: {
       frontend: 3,
       fullstack: 2,
@@ -249,11 +249,12 @@ export const projectMetadata: ProjectMetadata[] = [
         items: [
           "React",
           "TypeScript",
+          "Vite",
+          "Tailwind CSS",
           "Zustand",
           "TanStack Query",
           "React Hook Form",
           "Zod",
-          "Tailwind CSS",
         ],
       },
       {
@@ -261,15 +262,22 @@ export const projectMetadata: ProjectMetadata[] = [
         items: ["Node.js", "Express", "TypeScript"],
       },
       {
-        label: "База данных и ORM",
+        label: "Data",
         items: ["PostgreSQL", "Prisma ORM"],
       },
       {
-        label: "Авторизация и валидация",
-        items: ["OAuth (Google, GitHub)", "JWT", "Zod"],
+        label: "Auth",
+        items: ["OAuth (Google, GitHub)", "JWT"],
       },
     ],
-    featuredStack: [],
+
+    featuredStack: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Prisma ORM",
+    ],
     links: [
       {
         type: "repository",
